@@ -47,11 +47,12 @@ export default function DirectContact() {
         {/* Heading */}
         <motion.header variants={fadeUp} className="flex max-w-[552px] flex-col gap-2.5">
           <h2 className="text-[19px] font-bold leading-[25px] text-[#0A4B6E] sm:text-[26px] sm:leading-[31px]">
-            Prefer to reach out directly?
+            Contact the Right Team Directly
           </h2>
           <p className="text-[14px] font-normal leading-[21px] text-[#0A4B6E] sm:text-[20px] sm:leading-[28px]">
-            Get in touch with the right team faster through our direct contact
-            channels.
+            Choose the contact channel that best suits your enquiry. For
+            infrastructure site safety discussions and product evaluations, use
+            the sales contact details or submit the enquiry form.
           </p>
         </motion.header>
 

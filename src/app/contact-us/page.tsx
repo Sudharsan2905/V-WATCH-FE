@@ -1,8 +1,16 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
 import PageHero from "@/components/common/PageHero";
 import HelpCards from "@/components/contact/HelpCards";
 import DirectContact from "@/components/contact/DirectContact";
 import Footer from "@/components/layout/Footer";
+
+export const metadata: Metadata = {
+  title: "VWatch | Site Safety for Infrastructure Projects",
+  description:
+    "Connect with V-Watch AI. Contact our team about workforce visibility, site access, compliance and operational oversight.",
+  alternates: { canonical: "/contact-us" },
+};
 
 export default function ContactUsPage() {
   return (
@@ -10,14 +18,15 @@ export default function ContactUsPage() {
       <Navbar active="Contact Us" />
       <PageHero
         bgImage="/contact/Subtract.png"
-        heading="Get in Touch With Our Team"
-        description="Whether you're exploring solutions, have questions, or need support we're here to help."
+        heading="Discuss Site Safety for Your Infrastructure Project"
+        description="Connect with V-Watch AI to discuss site safety and operational visibility across infrastructure projects. Tell us about your project, workforce and site requirements so our team can help you explore the relevant solutions."
       />
       <HelpCards />
       <DirectContact />
       <Footer
-        ctaTitle="Looking for a full walkthrough?"
-        ctaText="If you're evaluating solutions or ready to explore implementation, we recommend booking a demo for a more detailed session."        ctaVariant="light"
+        ctaTitle="Explore Site Safety Solutions for Infrastructure"
+        ctaText="If you are evaluating solutions or planning an implementation, book a walkthrough with the V-Watch AI team."
+        ctaVariant="light"
       />
     </div>
   );
