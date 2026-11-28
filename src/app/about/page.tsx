@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
 import HeroSection from "@/components/about/HeroSection";
 import WhatWeSee from "@/components/about/WhatWeSee";
@@ -6,7 +7,15 @@ import OurApproach from "@/components/about/OurApproach";
 import VWatchAIPlatform from "@/components/about/VWatchAIPlatform";
 import WhyWeBuilt from "@/components/about/WhyWeBuilt";
 import WhatMakesUsDifferent from "@/components/about/WhatMakesUsDifferent";
+import WorkforceCapabilities from "@/components/about/WorkforceCapabilities";
 import Footer from "@/components/layout/Footer";
+
+export const metadata: Metadata = {
+  title: "VWatch | Workforce Management Software for Site Operations",
+  description:
+    "Discover V-Watch AI workforce management software for better workforce visibility, access coordination and task management across complex site operations.",
+  alternates: { canonical: "/about" },
+};
 
 export default function AboutPage() {
   return (
@@ -16,12 +25,14 @@ export default function AboutPage() {
       <WhatWeSee />
       <OurVision />
       <OurApproach />
+      <WorkforceCapabilities />
       <VWatchAIPlatform />
       <WhyWeBuilt />
       <WhatMakesUsDifferent />
       <Footer
-        ctaTitle="See how V-Watch AI works for your operations"
-        ctaText="Discover how a connected platform can give you full visibility, stronger control, and better decision-making across your organization."        ctaVariant="light"
+        ctaTitle="See How V-Watch AI Can Support Your Workforce Operations"
+        ctaText="Discover how a connected platform can improve workforce visibility, strengthen operational control and support better decision-making across your organization."
+        ctaVariant="light"
       />
     </div>
   );

@@ -97,7 +97,7 @@ export default function HeroSection() {
               className="text-[28px] sm:text-[38px] lg:text-[50px] font-black leading-[1.3] lg:leading-[68px] tracking-[1px] text-white"
               style={{ textShadow: "0px 4px 104px black" }}
             >
-              Building the Future of Site Intelligence
+              Workforce Management Software for Connected Site Operations
             </motion.h1>
           </motion.div>
 
@@ -107,9 +107,10 @@ export default function HeroSection() {
             style={{ textShadow: "0px 4px 104px black" }}
             variants={fadeUp}
           >
-            V-Watch AI exists to help organizations gain complete visibility,
-            control, and accountability across their operations from access and
-            safety to workforce and execution.
+            Improve workforce visibility and operational coordination through
+            V-Watch AI. Connect workforce information with site access, task
+            management and real-time operational activity to help teams maintain
+            better oversight across complex environments.
           </motion.p>
         </motion.div>
       </div>

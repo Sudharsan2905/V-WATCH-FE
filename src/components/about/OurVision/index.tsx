@@ -53,11 +53,45 @@ export default function OurVision() {
         className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[60px] lg:pt-[60px]"
       >
         <h2 className="text-[22px] lg:text-[26px] font-bold text-[#0a4b6e] leading-normal mb-[10px]">
-          Our Vision
+          One Connected Platform for People, Movement and Operations
         </h2>
-        <p className="font-lato text-[18px] lg:text-[20px] font-normal text-[#0a4b6e] leading-[28px]">
-          One platform. Total operational control.
+        <p className="font-lato text-[18px] lg:text-[20px] font-normal text-[#0a4b6e] leading-[28px] max-w-[820px]">
+          V-Watch AI is built to unify critical layers of an operating
+          environment into one connected platform, providing visibility and
+          control across people, movement, operations and workforce activity.
         </p>
+
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          <article className="flex flex-col gap-2 rounded-[22px] bg-white p-6 shadow-[0px_4px_24px_rgba(10,75,110,0.07)]">
+            <h3 className="font-['Lato'] text-[18px] font-bold leading-[1.3] text-[#0a4b6e]">
+              People and Workforce Visibility
+            </h3>
+            <p className="font-['Lato'] text-[15px] leading-[24px] text-[#314158]">
+              Connect workforce information with the wider operational
+              environment to help teams understand who is on site and maintain
+              visibility across workforce activity.
+            </p>
+          </article>
+          <article className="flex flex-col gap-2 rounded-[22px] bg-white p-6 shadow-[0px_4px_24px_rgba(10,75,110,0.07)]">
+            <h3 className="font-['Lato'] text-[18px] font-bold leading-[1.3] text-[#0a4b6e]">
+              Movement and Site Activity
+            </h3>
+            <p className="font-['Lato'] text-[15px] leading-[24px] text-[#314158]">
+              Bring movement and location information into the wider operational
+              picture to support visibility across people, vehicles and site
+              activity.
+            </p>
+          </article>
+          <article className="flex flex-col gap-2 rounded-[22px] bg-white p-6 shadow-[0px_4px_24px_rgba(10,75,110,0.07)]">
+            <h3 className="font-['Lato'] text-[18px] font-bold leading-[1.3] text-[#0a4b6e]">
+              Operations and Task Coordination
+            </h3>
+            <p className="font-['Lato'] text-[15px] leading-[24px] text-[#314158]">
+              Connect operational workflows and task management with workforce
+              information to support more coordinated day-to-day execution.
+            </p>
+          </article>
+        </div>
       </motion.div>
 
       {/* Mobile / tablet layout — dark "belief" card first, then the goal card,

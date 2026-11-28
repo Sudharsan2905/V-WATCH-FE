@@ -31,19 +31,18 @@ function useFitScale(designWidth: number) {
 const LEFT_ROWS = [
   {
     icon: "/about/what-we-see-icon-access.webp",
-    text: "Access control is separate from workforce management",
+    title: "Workforce and Access Information Are Disconnected",
+    text: "When access control and workforce management operate separately, teams can struggle to maintain a consistent view of people, permissions and site activity.",
   },
   {
     icon: "/about/what-we-see-icon-safety.webp",
-    text: "Safety and compliance are tracked manually",
+    title: "Safety and Compliance Require Better Visibility",
+    text: "When safety and compliance information is tracked manually, it can be difficult to maintain timely oversight across active work environments.",
   },
   {
     icon: "/about/what-we-see-icon-incident.webp",
-    text: "Operational workflows are managed across multiple tools",
-  },
-  {
-    icon: "/about/what-we-see-icon-assets.webp",
-    text: "Data exists — but it is fragmented and difficult to trust",
+    title: "Operational Tasks Are Spread Across Multiple Tools",
+    text: "Disconnected workflows can make it harder to coordinate responsibilities, follow activity and make decisions using consistent operational information.",
   },
 ];
 
@@ -58,6 +57,17 @@ export default function WhatWeSee() {
   return (
     <section className="relative z-10 -mt-[46px] rounded-tl-[46px] rounded-tr-[46px] bg-[#F5FBFF] py-[60px] lg:py-[80px]">
       <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[60px]">
+        <div className="mb-10 max-w-[820px]">
+          <h2 className="text-[22px] lg:text-[28px] font-bold text-[#0a4b6e] leading-normal mb-3">
+            Bring Workforce Information and Site Operations into One View
+          </h2>
+          <p className="font-lato text-[16px] lg:text-[18px] text-[#314158] leading-[26px]">
+            Workforce activity is often managed across disconnected systems.
+            Access information, safety records and operational workflows may sit
+            in separate tools, making it harder for teams to understand what is
+            happening across a site.
+          </p>
+        </div>
 
 
         {/* 3-column layout. On tablet (md) the fixed-width illustration can't sit
@@ -92,9 +102,14 @@ export default function WhatWeSee() {
                       />
                     </div>
                   </div>
-                  <p className="flex-1 min-w-0 text-[14px] lg:text-[18px] text-[#0f172a] leading-[24px]">
-                    {row.text}
-                  </p>
+                  <div className="flex-1 min-w-0">
+                    <h3 className="font-bold text-[15px] lg:text-[18px] text-[#0a4b6e] leading-[1.3] mb-1">
+                      {row.title}
+                    </h3>
+                    <p className="text-[14px] lg:text-[16px] text-[#314158] leading-[24px]">
+                      {row.text}
+                    </p>
+                  </div>
                 </motion.div>
               ))}
             </div>
