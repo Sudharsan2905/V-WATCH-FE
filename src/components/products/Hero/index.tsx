@@ -67,9 +67,9 @@ export default function ProductsHero({
   badgeDotColor = "#86D58B",
   // headingLines = ["One Platform", "Multiple Capabilities", "Total Control"],
   descriptionLines = [
-    "V-Watch AI brings together a suite of integrated capabilities",
-    "that manage your workforce, operations, assets, and security",
-    "all in one connected system.",
+    "Manage asset information, maintenance activities and operational workflows",
+    "through one connected CMMS software platform. V-Watch AI helps teams",
+    "improve visibility across assets, coordinate maintenance work and connect day-to-day operations.",
   ],
   // boldLine = "Start with what you need. Scale as you grow.",
   imageSrc = "/products/hero.png",
@@ -183,10 +183,10 @@ export default function ProductsHero({
               </motion.span> */}
 
                 {/* Heading */}
-                <h1 className="max-w-[642px] w-full text-[34px] font-black leading-[1.2] tracking-[0.5px] text-white sm:text-[44px] lg:text-[50px] lg:leading-[68px]">
+                <h1 className="max-w-[740px] w-full text-[34px] font-black leading-[1.2] tracking-[0.5px] text-white sm:text-[44px] lg:text-[50px] lg:leading-[68px]">
                   <span className="block overflow-hidden">
                     <motion.span variants={lineReveal} className="block">
-                      Manage Your People and The Work They Do
+                      CMMS Software Platform for Connected Asset &amp; Maintenance Operations
                     </motion.span>
                   </span>
                 </h1>

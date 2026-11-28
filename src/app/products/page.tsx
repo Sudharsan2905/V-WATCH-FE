@@ -2,6 +2,7 @@ import { ECOSYSTEM_HEADER } from "@/constants/products";
 import Navbar from "@/components/layout/Navbar";
 import ProductsHero from "@/components/products/Hero";
 import CapabilityTabs from "@/components/products/CapabilityTabs";
+import PlatformCapabilities from "@/components/products/PlatformCapabilities";
 import Ecosystem from "@/components/products/Ecosystem";
 import Footer from "@/components/layout/Footer";
 import SectionHeader from "@/components/common/SectionHeader";
@@ -15,9 +16,9 @@ import { buildPageMetadata, type PageSeo } from "@/lib/seo";
 const SEO: PageSeo = {
   path: "/products",
   name: "V-Watch AI",
-  title: "VWatch | Facility Management & CMMS Software Platform",
+  title: "VWatch | CMMS Software Platform for Asset & Maintenance Management",
   description:
-    "VWatch AI combines facility management software, CMMS, work order and preventive maintenance tools with construction site workforce management.",
+    "Explore V-Watch AI's CMMS software platform to manage assets, coordinate maintenance workflows and connect operational data across your facilities.",
   heading: "V-Watch AI facility management and CMMS topics",
   keywords: [
     "facility management software",
@@ -47,15 +48,17 @@ export default function ProductsPage() {
       <ProductsHero />
       <SeoKeywords {...SEO} />
       <CapabilityTabs />
+      <PlatformCapabilities />
       <SectionHeader 
         {...ECOSYSTEM_HEADER}
+        className="lg:pt-20"
         titleClassName="max-w-[642px]"
         subtitleClassName="max-w-[962px]"
       />
       <Ecosystem />
       <Footer
-        ctaTitle="Start with what you need. Expand as you grow."
-        ctaText="Whether you're looking to improve workforce visibility, automate operations, or strengthen security, V-Watch AI gives you the flexibility to scale."
+        ctaTitle="Start with What You Need. Expand as You Grow."
+        ctaText="Whether you want to improve asset visibility, coordinate maintenance workflows, connect workforce activity or strengthen operational oversight, V-Watch AI gives you the flexibility to explore capabilities based on your needs."
       />
     </div>
   );

@@ -116,14 +116,20 @@ export default function Ecosystem() {
             >
               <motion.div
                 variants={fadeUp}
-                className="flex items-center gap-3.5 mt-6 px-4 lg:mt-0 lg:px-0"
+                className="flex items-start gap-3.5 mt-6 px-4 lg:mt-0 lg:px-0"
               >
                 <IconBox src="/products/eco/icon-integrators.svg" />
-                <p className="flex-1 text-[20px] font-bold leading-[26px] text-[#0A4B6E]">
-                  System Integrators
-                  <br />
-                  On-ground delivery and implementation
-                </p>
+                <div className="flex-1">
+                  <h3 className="text-[20px] font-bold leading-[26px] text-[#0A4B6E]">
+                    System Integrators
+                  </h3>
+                  <p className="mt-1 text-[14px] leading-[1.5] text-[#4E6174]">
+                    Work with regional implementation partners that provide
+                    on-ground delivery and implementation support. The Products
+                    page currently lists partners in Malaysia, Singapore and
+                    India.
+                  </p>
+                </div>
               </motion.div>
 
               <motion.div
@@ -200,10 +206,10 @@ export default function Ecosystem() {
 
           <TechnologyPartners
             content={{
-              title:"Technology Partners",
-              subtitle:"Integrated with leading systems",
+              title: "Technology Partners",
+              subtitle: "Integrated with leading systems",
               description:
-                "V-Watch AI integrates with industry-leading technologies to extend functionality and work within your existing ecosystem. ",
+                "Connect V-Watch AI with relevant technologies and existing systems to extend functionality and support the agreed technical environment.",
               note: "Designed to integrate not replace your existing systems.",
             }}
           />
