@@ -246,6 +246,18 @@ export default function CapabilityTabs() {
         ref={sectionRef}
         className="relative z-10 mx-auto flex items-center w-full max-w-[1410px] flex-col gap-10"
       >
+        <div className="flex max-w-[820px] flex-col items-center gap-3 text-center">
+          <h2 className="text-[28px] font-black leading-[1.2] text-[#030515] sm:text-[36px] lg:text-[42px]">
+            One Connected Platform for Your Operational Capabilities
+          </h2>
+          <p className="text-[15px] leading-[1.6] text-[#4E6174] sm:text-[17px]">
+            V-Watch AI brings together integrated capabilities for workforce
+            management, operations, movement and logistics, assets and quality,
+            safety and compliance, intelligence and AI, and system integrations.
+            Explore the capabilities relevant to your operational requirements.
+          </p>
+        </div>
+
         <LayoutGroup>
           <motion.div
             ref={tabScrollerRef}
