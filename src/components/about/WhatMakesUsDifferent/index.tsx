@@ -16,25 +16,19 @@ const FEATURE_CARDS: FeatureCardData[] = [
     key: "realtime",
     fullIcon: "/about/diff-icon-realtime.svg",
     title: "Real-Time Visibility Across Operations",
-    body: "From access to movement to execution everything is tracked live.",
+    body: "Connect access, movement and execution information to give teams a clearer view of activity across their operating environment.",
   },
   {
     key: "scale",
     fullIcon: "/about/diff-icon-scale.svg",
-    title: "Built for Scale and Complexity",
-    body: "Designed to support large workforces, multiple stakeholders, and high-activity environments.",
-  },
-  {
-    key: "proof",
-    fullIcon: "/about/diff-icon-proof.svg",
-    title: "Proof-Driven, Not Assumption-Based",
-    body: "Every action is backed by data — providing clear, verifiable insights.",
+    title: "Built for Scale and Multiple Stakeholders",
+    body: "Describe the platform's positioning for large workforces, multiple stakeholders and complex operating environments, as stated on the current About page.",
   },
   {
     key: "unified",
     fullIcon: "/about/diff-icon-unified.svg",
-    title: "A Unified System Not Separate Tools",
-    body: "All critical functions are connected in one platform.",
+    title: "A Unified System, Not Separate Tools",
+    body: "Bring critical functions together in one connected platform rather than managing each operational area in isolation.",
   },
 ];
 
@@ -54,9 +48,9 @@ function FeatureCard({ card }: { card: FeatureCardData }) {
         />
       </div>
       <div>
-        <h4 className="font-['Lato'] text-[18px] font-bold leading-[100%] tracking-[0px] text-[#0F172A] mb-[8px]">
+        <h3 className="font-['Lato'] text-[18px] font-bold leading-[100%] tracking-[0px] text-[#0F172A] mb-[8px]">
           {card.title}
-        </h4>
+        </h3>
         <p className="font-['Lato'] text-[16px] font-normal leading-[24px] tracking-[0px] text-[#314158]">
           {card.body}
         </p>
@@ -92,8 +86,8 @@ export default function WhatMakesUsDifferent() {
             <div className="w-[7px] h-[7px] rounded-full bg-[#0a4b6e] flex-shrink-0" />
           </div>
 
-          <h2 className="font-['Lato'] text-[24px] font-bold leading-[100%] tracking-[0px] text-center text-[#0A4B6E] whitespace-nowrap px-4">
-            What make us different
+          <h2 className="font-['Lato'] text-[22px] lg:text-[26px] font-bold leading-[1.2] tracking-[0px] text-center text-[#0A4B6E] px-4">
+            Workforce Management Built for Complex, High-Activity Environments
           </h2>
 
           {/* Right dot fading into line */}
@@ -106,13 +100,13 @@ export default function WhatMakesUsDifferent() {
           </div>
         </div>
 
-        {/* 4 cards in a single row */}
+        {/* 3 cards in a single row */}
         <motion.div
           initial="hidden"
           whileInView="show"
           viewport={viewportReveal}
           variants={staggerContainer}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[16px] lg:gap-[24px]"
+          className="grid grid-cols-1 md:grid-cols-3 gap-[16px] lg:gap-[24px]"
         >
           {FEATURE_CARDS.map((card) => (
             <FeatureCard key={card.key} card={card} />
