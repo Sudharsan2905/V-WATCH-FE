@@ -326,9 +326,16 @@ export default function ContactForm() {
       onSubmit={handleSubmit}
       className={`relative flex w-full flex-col items-center gap-5 rounded-[36px] bg-white p-5 ${CARD_SHADOW} xl:h-[563px] xl:w-[548px]`}
     >
-      <h3 className="text-center text-[20px] font-bold leading-[25px] text-[#0A4B6E] sm:text-[24px] sm:leading-[29px]">
-        Send us a message
-      </h3>
+      <div className="flex flex-col items-center gap-1.5 text-center">
+        <h2 className="text-[20px] font-bold leading-[25px] text-[#0A4B6E] sm:text-[24px] sm:leading-[29px]">
+          Tell Us About Your Infrastructure Site Safety Needs
+        </h2>
+        <p className="text-[13px] leading-[19px] text-[#4E6174]">
+          Share a few details about your organization and project. This will
+          help our team understand your enquiry and direct it to the right
+          person.
+        </p>
+      </div>
 
       <div className="flex w-full flex-col gap-4">
         {PAIRED_FIELDS.map((row) => (

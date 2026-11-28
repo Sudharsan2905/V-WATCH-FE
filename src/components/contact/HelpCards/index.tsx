@@ -173,11 +173,12 @@ export default function HelpCards() {
         {/* Heading */}
         <motion.header variants={fadeUp} className="flex w-full max-w-[1160px] flex-col gap-2.5">
           <h2 className="text-[19px] font-bold leading-[25px] text-[#0A4B6E] sm:text-[26px] sm:leading-[31px]">
-            How Can We Help You?
+            How Can We Help with Your Infrastructure Site Safety Requirements?
           </h2>
           <p className="max-w-[735px] text-[14px] font-normal leading-[21px] text-[#0A4B6E] sm:text-[20px] sm:leading-[28px]">
-            Connect with our team to explore solutions, get answers, and receive
-            the support you need every step of the way.
+            Whether you are exploring site safety solutions, evaluating platform
+            capabilities or need assistance with an existing setup, connect with
+            the appropriate V-Watch AI team.
           </p>
         </motion.header>
 
@@ -207,8 +208,8 @@ export default function HelpCards() {
             {/* Left tall card */}
             <HelpCard
               iconSrc="/contact/icons/sales.svg"
-              title="Sales & Product Enquiries"
-              desc="Learn how V-Watch AI can work for your operations"
+              title="Sales and Product Enquiries"
+              desc="Discuss how V-Watch AI may support site safety, workforce visibility, site access and operational oversight."
               illustration={
                 <>
                   {/* Below lg the card is compact, so the phone illustration is
@@ -245,7 +246,7 @@ export default function HelpCards() {
               <HelpCard
                 iconSrc="/contact/icons/general.svg"
                 title="General Enquiries"
-                desc="Ask questions about our platform, capabilities, or solutions"
+                desc="Ask questions about the V-Watch AI platform, its capabilities or the solutions relevant to your project."
                 illustration={
                   <>
                     <Image
@@ -286,7 +287,7 @@ export default function HelpCards() {
               <HelpCard
                 iconSrc="/contact/icons/support.svg"
                 title="Support Requests"
-                desc="Get help with your current setup or technical issues"
+                desc="If you are an existing customer, contact the team for assistance with your current setup or technical issues."
                 illustration={
                   <>
                     <Image
