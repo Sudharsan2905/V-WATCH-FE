@@ -28,6 +28,7 @@ export default function OurApproach() {
         subtitle:
           "V-Watch AI follows a Capture, Control and Prove approach to help organizations collect operational data, manage permissions and workflows, and generate information that supports operational oversight.",
         steps: STEPS,
+        stepsAsHeadings: true,
       }}
     />
   );

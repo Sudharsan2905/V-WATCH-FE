@@ -51,12 +51,17 @@ type TechnologyPartnersContent = {
    * Mutually exclusive with `title` — `heading` wins if both are passed.
    */
   heading?: string;
+  /**
+   * Render `title` as an <h3> (the subtitle stays plain text beside it, looking
+   * exactly as before). Off by default so other pages keep their outline.
+   */
+  titleAsHeading?: boolean;
 };
 
 export default function TechnologyPartners({
   content = {},
 }: Readonly<{ content?: TechnologyPartnersContent }> = {}) {
-  const { title, subtitle, description, note, heading } = content;
+  const { title, subtitle, description, note, heading, titleAsHeading } = content;
 
   const mid = Math.ceil(TECH_PARTNER_LOGOS.length / 2);
   const row1 = TECH_PARTNER_LOGOS.slice(0, mid);
@@ -104,15 +109,28 @@ export default function TechnologyPartners({
                     className="size-8"
                   />
                 </span>
-                <p className="flex-1 font-lato text-[26px] font-bold leading-[26px] text-[#0A4B6E]">
-                  {title}
-                  {subtitle && (
-                    <>
-                      <br />
-                      {subtitle}
-                    </>
-                  )}
-                </p>
+                {titleAsHeading ? (
+                  // A <div>, not a <p>: a heading is not allowed inside a paragraph.
+                  <div className="flex-1 font-lato text-[26px] font-bold leading-[26px] text-[#0A4B6E]">
+                    <h3 className="inline">{title}</h3>
+                    {subtitle && (
+                      <>
+                        <br />
+                        {subtitle}
+                      </>
+                    )}
+                  </div>
+                ) : (
+                  <p className="flex-1 font-lato text-[26px] font-bold leading-[26px] text-[#0A4B6E]">
+                    {title}
+                    {subtitle && (
+                      <>
+                        <br />
+                        {subtitle}
+                      </>
+                    )}
+                  </p>
+                )}
               </motion.div>
               )}
               {description && !heading && (

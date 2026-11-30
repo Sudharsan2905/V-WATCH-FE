@@ -209,7 +209,7 @@ export default function HelpCards() {
             <HelpCard
               iconSrc="/contact/icons/sales.svg"
               title="Sales and Product Enquiries"
-              desc="Discuss how V-Watch AI may support site safety, workforce visibility, site access and operational oversight."
+              desc="Discuss how V-Watch AI may support site safety, workforce visibility, site access and operational requirements across your infrastructure project."
               illustration={
                 <>
                   {/* Below lg the card is compact, so the phone illustration is
@@ -246,7 +246,7 @@ export default function HelpCards() {
               <HelpCard
                 iconSrc="/contact/icons/general.svg"
                 title="General Enquiries"
-                desc="Ask questions about the V-Watch AI platform, its capabilities or the solutions relevant to your project."
+                desc="Ask questions about the V-Watch AI platform, its capabilities or the solutions relevant to your operating environment."
                 illustration={
                   <>
                     <Image

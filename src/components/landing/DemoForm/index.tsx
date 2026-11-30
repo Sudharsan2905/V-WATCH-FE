@@ -479,7 +479,7 @@ export default function DemoForm() {
             Request a walkthrough
           </p>
           <h2 id="book-demo-title" className={`${T.h2} text-white`}>
-            Book a Free
+            Book a Free{" "}
             <br />
             Demonstration
           </h2>

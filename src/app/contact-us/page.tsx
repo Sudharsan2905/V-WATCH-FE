@@ -8,7 +8,7 @@ import Footer from "@/components/layout/Footer";
 export const metadata: Metadata = {
   title: "VWatch | Site Safety for Infrastructure Projects",
   description:
-    "Connect with V-Watch AI. Contact our team about workforce visibility, site access, compliance and operational oversight.",
+    "Discuss site safety for infrastructure projects with V-Watch AI. Contact our team about workforce visibility, site access, compliance and operational oversight.",
   alternates: { canonical: "/contact-us" },
 };
 
@@ -25,7 +25,7 @@ export default function ContactUsPage() {
       <DirectContact />
       <Footer
         ctaTitle="Explore Site Safety Solutions for Infrastructure"
-        ctaText="If you are evaluating solutions or planning an implementation, book a walkthrough with the V-Watch AI team."
+        ctaText="If you are evaluating solutions or planning an implementation, book a walkthrough with the V-Watch AI team to discuss your infrastructure environment and operational requirements."
         ctaVariant="light"
       />
     </div>

@@ -1,15 +1,21 @@
+// PLACEHOLDER COPY: the client's sheet gave writer instructions for these three
+// cards, not final text. The wording below only restates what the site already
+// says (the "HRMS + Task Management" module, workforce and performance, and the
+// Products page's person / access / task / work-programme capabilities). It
+// deliberately makes no promise about assignment, scheduling, rostering,
+// payroll or productivity scoring. Replace with the client's approved copy.
 const WORKFORCE_ITEMS = [
   {
     title: "HRMS and Workforce Information",
-    desc: "Present the HRMS capabilities supported by the current V-Watch AI configuration, explaining how workforce information is managed and connected to site operations.",
+    desc: "The HRMS module keeps workforce information within the wider V-Watch AI platform, so people, access and site operations are connected rather than managed in separate tools.",
   },
   {
     title: "Task Management and Execution",
-    desc: "Explain how task management supports the coordination of operational work and workforce responsibilities. Confirm the exact task assignment, scheduling and tracking functions before publishing.",
+    desc: "Task management supports the coordination of operational work and workforce responsibilities.",
   },
   {
     title: "Workforce and Performance Visibility",
-    desc: "Show how workforce information and operational data contribute to performance visibility. Avoid promising productivity scoring or automated performance evaluation unless these are confirmed product features.",
+    desc: "Workforce information and operational data come together in one platform, contributing to visibility of workforce activity and performance.",
   },
 ] as const;
 
@@ -30,8 +36,7 @@ export default function WorkforceCapabilities() {
           <p className="font-lato text-[16px] leading-[26px] text-[#314158] lg:text-[18px]">
             V-Watch AI describes its workforce capability through an HRMS + Task
             Management module, connecting workforce and performance with the
-            wider platform. Use this section to explain the workforce functions
-            available in the live product.
+            wider platform.
           </p>
         </div>
 

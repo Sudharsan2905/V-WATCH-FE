@@ -30,7 +30,7 @@ export default function HandoverGap() {
       <div className="flex flex-col gap-[15px]">
         <Eyebrow>The handover gap</Eyebrow>
         <h2 id="handover-gap-title" className={`${T.h2} text-[#19213D]`}>
-          Construction Ends.
+          Construction Ends.{" "}
           <br />
           The Questions Don&apos;t.
         </h2>
