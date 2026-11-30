@@ -413,6 +413,28 @@ export default function CapabilityTabs() {
             </motion.div>
           </div>
         </div>
+
+        {/* Every tab's full content, in the page HTML but not displayed
+            (`hidden`): the panel above shows one tab at a time, and only after
+            a click, so without this a crawler (or any visitor without
+            JavaScript) would only ever see the first tab. Plain text, no
+            headings: the tab labels are controls, not headings. */}
+        <div hidden data-crawlable-tabs>
+          {TABS.map((t) => (
+            <div key={t.key}>
+              <p>{t.key}</p>
+              <p>{t.subtitle}</p>
+              <ul>
+                {t.items.map((it) => (
+                  <li key={it.title}>
+                    <p>{it.title}</p>
+                    {it.desc && <p>{it.desc}</p>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
     </MotionConfig>

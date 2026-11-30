@@ -207,6 +207,7 @@ export default function Ecosystem() {
           <TechnologyPartners
             content={{
               title: "Technology Partners",
+              titleAsHeading: true,
               subtitle: "Integrated with leading systems",
               description:
                 "Connect V-Watch AI with relevant technologies and existing systems to extend functionality and support the agreed technical environment.",

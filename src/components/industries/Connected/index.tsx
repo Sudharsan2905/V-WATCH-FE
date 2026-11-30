@@ -44,6 +44,12 @@ type ConnectedContent = {
   heading?: string;
   subtitle?: string;
   steps?: Step[];
+  /**
+   * Render each step title as an <h3> (desktop layout only, so a title appears
+   * once in the page, not once per layout). Off by default so other pages keep
+   * their current heading outline.
+   */
+  stepsAsHeadings?: boolean;
 };
 
 const ASSET = "/industries/construction/connected";
@@ -118,7 +124,11 @@ function Medallion({ icon }: Readonly<{ icon: string }>) {
 
 // Description card — full 2px #0A8EC8 border, 16px radius, gradient fill.
 // Figma: width 288 (fill), min-height 135, padding 16, gap 6.
-function DescCard({ step, delay = 0 }: Readonly<{ step: Step; delay?: number }>) {
+function DescCard({
+  step,
+  delay = 0,
+  asHeading = false,
+}: Readonly<{ step: Step; delay?: number; asHeading?: boolean }>) {
   return (
     <motion.div
       variants={fadeUp}
@@ -126,7 +136,11 @@ function DescCard({ step, delay = 0 }: Readonly<{ step: Step; delay?: number }>)
       className="flex w-full min-h-[135px] flex-col items-center justify-center gap-1.5 rounded-[16px] border-2 border-[#0A8EC8] p-4 text-center"
       style={{ background: "linear-gradient(to bottom, #F4FBFF 0%, #FFFFFF 100%)" }}
     >
-      <p className="text-[19px] font-bold leading-[24px] text-[#13476B]">{step.title}</p>
+      {asHeading ? (
+        <h3 className="text-[19px] font-bold leading-[24px] text-[#13476B]">{step.title}</h3>
+      ) : (
+        <p className="text-[19px] font-bold leading-[24px] text-[#13476B]">{step.title}</p>
+      )}
       <p className="font-['Lato'] text-[16px] font-normal leading-[24px] tracking-normal text-[#005276]">{step.desc}</p>
     </motion.div>
   );
@@ -231,6 +245,7 @@ export default function Connected({
     heading = "From site entry to project execution fully connected",
     subtitle = "",
     steps = [],
+    stepsAsHeadings = false,
   } = connected;
 
   return (
@@ -288,7 +303,11 @@ export default function Connected({
                   <motion.div variants={fadeUp} custom={CARDS_START + i * CARD_STAGGER}>
                     <Medallion icon={step.icon} />
                   </motion.div>
-                  <DescCard step={step} delay={CARDS_START + i * CARD_STAGGER + 0.15} />
+                  <DescCard
+                    step={step}
+                    delay={CARDS_START + i * CARD_STAGGER + 0.15}
+                    asHeading={stepsAsHeadings}
+                  />
                 </div>
               </Fragment>
             ))}

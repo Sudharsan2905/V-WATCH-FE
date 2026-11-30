@@ -22,7 +22,10 @@ const FEATURE_CARDS: FeatureCardData[] = [
     key: "scale",
     fullIcon: "/about/diff-icon-scale.svg",
     title: "Built for Scale and Multiple Stakeholders",
-    body: "Describe the platform's positioning for large workforces, multiple stakeholders and complex operating environments, as stated on the current About page.",
+    // PLACEHOLDER: the sheet gave a writer instruction here, not final text. This
+    // restates the site's earlier wording (large workforces, multiple
+    // stakeholders, high-activity environments). Replace with approved copy.
+    body: "Designed to support large workforces, multiple stakeholders and complex operating environments.",
   },
   {
     key: "unified",
@@ -76,7 +79,7 @@ export default function WhatMakesUsDifferent() {
       />
       <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[60px]">
         {/* Section heading with decorative lines */}
-        <div className="flex items-center mb-[40px] lg:mb-[48px]">
+        <div className="flex items-center mb-[16px]">
           {/* Left line fading into dot */}
           <div className="flex-1 flex items-center">
             <div
@@ -99,6 +102,12 @@ export default function WhatMakesUsDifferent() {
             />
           </div>
         </div>
+
+        <p className="mx-auto mb-[40px] max-w-[820px] px-4 text-center font-['Lato'] text-[15px] leading-[24px] text-[#314158] lg:mb-[48px] lg:text-[17px] lg:leading-[26px]">
+          V-Watch AI is positioned for large workforces, multiple stakeholders
+          and high-activity environments, with real-time visibility across
+          operations and connected functions in one platform.
+        </p>
 
         {/* 3 cards in a single row */}
         <motion.div

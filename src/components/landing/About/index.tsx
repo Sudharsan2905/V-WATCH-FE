@@ -20,7 +20,7 @@ export default function About() {
         <article className="flex flex-col gap-[15px] lg:max-w-[564px]">
           <Eyebrow>About the company</Eyebrow>
           <h2 id="about-title" className={`${T.h3} text-[#122338]`}>
-            V-Watch AI by
+            V-Watch AI by{" "}
             <br />
             SS Group International
           </h2>
