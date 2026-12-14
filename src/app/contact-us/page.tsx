@@ -4,6 +4,8 @@ import PageHero from "@/components/common/PageHero";
 import HelpCards from "@/components/contact/HelpCards";
 import DirectContact from "@/components/contact/DirectContact";
 import Footer from "@/components/layout/Footer";
+import JsonLd from "@/components/common/JsonLd";
+import contactSchema from "@/data/schema/contact-us.json";
 
 export const metadata: Metadata = {
   title: "VWatch | Site Safety for Infrastructure Projects",
@@ -15,6 +17,7 @@ export const metadata: Metadata = {
 export default function ContactUsPage() {
   return (
     <div className="relative bg-[#F2F8FE]">
+      <JsonLd data={contactSchema} />
       <Navbar active="Contact Us" />
       <PageHero
         bgImage="/contact/Subtract.png"

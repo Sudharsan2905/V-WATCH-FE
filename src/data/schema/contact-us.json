@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vwatch.ai/#organization",
+      "name": "V-Watch AI",
+      "legalName": "V-Watch Ai Sdn Bhd",
+      "url": "https://vwatch.ai/",
+      "description": "V-Watch AI is a business process automation platform developed by SS Group International. It supports workforce management, site access, compliance, asset management, maintenance and site operations.",
+      "email": "sales@vwatch.ai",
+      "telephone": "+60127499018",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 17, Jalan Ekoperniagaan, 2/6, Taman Ekoperniagaan",
+        "addressLocality": "Johor Bahru",
+        "addressRegion": "Johor",
+        "postalCode": "81100",
+        "addressCountry": "MY"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "sales@vwatch.ai",
+        "telephone": "+60127499018",
+        "url": "https://vwatch.ai/contact-us"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vwatch.ai/#website",
+      "url": "https://vwatch.ai/",
+      "name": "V-Watch AI",
+      "publisher": {
+        "@id": "https://vwatch.ai/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://vwatch.ai/contact-us#webpage",
+      "url": "https://vwatch.ai/contact-us",
+      "name": "VWatch | Site Safety for Infrastructure Projects",
+      "description": "Connect with V-Watch AI to discuss site safety and operational visibility across infrastructure projects. Contact the team about sales, product enquiries, general enquiries or support.",
+      "isPartOf": {
+        "@id": "https://vwatch.ai/#website"
+      },
+      "about": {
+        "@id": "https://vwatch.ai/#organization"
+      },
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://vwatch.ai/#organization"
+      },
+      "potentialAction": {
+        "@type": "CommunicateAction",
+        "name": "Contact V-Watch AI",
+        "target": "https://vwatch.ai/contact-us"
+      }
+    }
+  ]
+}

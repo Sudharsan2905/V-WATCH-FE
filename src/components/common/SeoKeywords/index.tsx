@@ -15,7 +15,8 @@ export default function SeoKeywords({
   description,
   keywords,
   heading,
-}: Readonly<PageSeo>) {
+  withJsonLd = true,
+}: Readonly<PageSeo & { withJsonLd?: boolean }>) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -29,13 +30,15 @@ export default function SeoKeywords({
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        // "<" escaped so the JSON can never close the script tag early.
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
+      {withJsonLd && (
+        <script
+          type="application/ld+json"
+          // "<" escaped so the JSON can never close the script tag early.
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+      )}
       <section aria-label={heading} className="sr-only" data-seo-keywords>
         <h2>{heading}</h2>
         <ul>
