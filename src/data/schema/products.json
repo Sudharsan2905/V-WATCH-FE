@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vwatch.ai/#organization",
+      "name": "V-Watch AI",
+      "legalName": "V-Watch Ai Sdn Bhd",
+      "url": "https://vwatch.ai/",
+      "description": "V-Watch AI is a business process automation platform developed by SS Group International. It supports workforce management, site access, compliance, asset management, maintenance and site operations.",
+      "email": "sales@vwatch.ai",
+      "telephone": "+60127499018",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 17, Jalan Ekoperniagaan, 2/6, Taman Ekoperniagaan",
+        "addressLocality": "Johor Bahru",
+        "addressRegion": "Johor",
+        "postalCode": "81100",
+        "addressCountry": "MY"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "sales@vwatch.ai",
+        "telephone": "+60127499018",
+        "url": "https://vwatch.ai/contact-us"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vwatch.ai/#website",
+      "url": "https://vwatch.ai/",
+      "name": "V-Watch AI",
+      "publisher": {
+        "@id": "https://vwatch.ai/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://vwatch.ai/products#software",
+      "name": "V-Watch AI",
+      "url": "https://vwatch.ai/products",
+      "applicationCategory": "BusinessApplication",
+      "description": "A connected CMMS and operations platform that helps teams manage asset information, maintenance activities and operational workflows, alongside workforce, movement, logistics, safety and compliance capabilities.",
+      "publisher": {
+        "@id": "https://vwatch.ai/#organization"
+      },
+      "featureList": [
+        "Asset management",
+        "Maintenance and service management",
+        "Work orders and preventive maintenance",
+        "Maintenance reporting and insights",
+        "Workforce management",
+        "Operations and workflow management",
+        "Movement and logistics management",
+        "Safety and compliance capabilities",
+        "Operational intelligence and integrations"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vwatch.ai/products#webpage",
+      "url": "https://vwatch.ai/products",
+      "name": "VWatch | CMMS Software Platform for Asset & Maintenance Management",
+      "description": "Manage asset information, maintenance activities and operational workflows through one connected CMMS software platform. V-Watch AI helps teams improve visibility across assets, coordinate maintenance work and connect day-to-day operations.",
+      "isPartOf": {
+        "@id": "https://vwatch.ai/#website"
+      },
+      "about": {
+        "@id": "https://vwatch.ai/#organization"
+      },
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://vwatch.ai/products#software"
+      }
+    }
+  ]
+}

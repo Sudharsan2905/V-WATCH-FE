@@ -9,6 +9,8 @@ import WhyWeBuilt from "@/components/about/WhyWeBuilt";
 import WhatMakesUsDifferent from "@/components/about/WhatMakesUsDifferent";
 import WorkforceCapabilities from "@/components/about/WorkforceCapabilities";
 import Footer from "@/components/layout/Footer";
+import JsonLd from "@/components/common/JsonLd";
+import aboutSchema from "@/data/schema/about.json";
 
 export const metadata: Metadata = {
   title: "VWatch | Workforce Management Software for Site Operations",
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="relative bg-[#F5FBFF] overflow-x-hidden">
+      <JsonLd data={aboutSchema} />
       <Navbar active="About Us" />
       <HeroSection />
       <WhatWeSee />

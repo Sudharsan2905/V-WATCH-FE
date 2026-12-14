@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vwatch.ai/#organization",
+      "name": "V-Watch AI",
+      "legalName": "V-Watch Ai Sdn Bhd",
+      "url": "https://vwatch.ai/",
+      "description": "V-Watch AI is a business process automation platform developed by SS Group International. It supports workforce management, site access, compliance, asset management, maintenance and site operations.",
+      "email": "sales@vwatch.ai",
+      "telephone": "+60127499018",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 17, Jalan Ekoperniagaan, 2/6, Taman Ekoperniagaan",
+        "addressLocality": "Johor Bahru",
+        "addressRegion": "Johor",
+        "postalCode": "81100",
+        "addressCountry": "MY"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "sales@vwatch.ai",
+        "telephone": "+60127499018",
+        "url": "https://vwatch.ai/contact-us"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vwatch.ai/#website",
+      "url": "https://vwatch.ai/",
+      "name": "V-Watch AI",
+      "publisher": {
+        "@id": "https://vwatch.ai/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://vwatch.ai/about#webpage",
+      "url": "https://vwatch.ai/about",
+      "name": "V-Watch AI — Workforce Management & Site Safety for Infrastructure",
+      "description": "V-Watch AI helps organizations gain visibility, control and accountability across operations, including access, safety, workforce management and execution.",
+      "isPartOf": {
+        "@id": "https://vwatch.ai/#website"
+      },
+      "about": {
+        "@id": "https://vwatch.ai/#organization"
+      },
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://vwatch.ai/#organization"
+      }
+    }
+  ]
+}

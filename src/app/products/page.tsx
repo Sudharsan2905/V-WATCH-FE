@@ -7,6 +7,8 @@ import Ecosystem from "@/components/products/Ecosystem";
 import Footer from "@/components/layout/Footer";
 import SectionHeader from "@/components/common/SectionHeader";
 import SeoKeywords from "@/components/common/SeoKeywords";
+import JsonLd from "@/components/common/JsonLd";
+import productsSchema from "@/data/schema/products.json";
 import { buildPageMetadata, type PageSeo } from "@/lib/seo";
 
 // SEO for the "Digital Site Access System" keyword tab (which actually holds
@@ -44,9 +46,12 @@ export const metadata = buildPageMetadata(SEO);
 export default function ProductsPage() {
   return (
     <div className="relative bg-[#030515]">
+      <JsonLd data={productsSchema} />
       <Navbar active="Products" />
       <ProductsHero />
-      <SeoKeywords {...SEO} />
+      {/* The page's only SoftwareApplication JSON-LD is the supplied schema
+          above, so the keyword component's own JSON-LD is switched off. */}
+      <SeoKeywords {...SEO} withJsonLd={false} />
       <CapabilityTabs />
       <PlatformCapabilities />
       <SectionHeader 
