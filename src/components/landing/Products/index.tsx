@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useId, useRef, useState, type PointerEvent } from "react";
-import { Check, Eyebrow, Section, T } from "../ui";
+import { ArrowUpRight, buttonClass, Check, Eyebrow, Section, T } from "../ui";
 
 // How long the pointer must rest on a card before it auto-expands (mobile).
 const HOVER_OPEN_DELAY_MS = 1500;
@@ -19,6 +20,8 @@ type Product = {
   icon: string;
   intro: string;
   features: Feature[];
+  // Product page the "Learn More" button links to.
+  href: string;
 };
 
 const PRODUCTS: Product[] = [
@@ -43,6 +46,7 @@ const PRODUCTS: Product[] = [
       "Video Analytics (Ai Safety/PPE/Zones)",
       "Mobile App (Live Alerts & Incident Updates)",
     ],
+    href: "/pre-construction",
   },
   {
     name: "Aegis",
@@ -70,6 +74,7 @@ const PRODUCTS: Product[] = [
       "Human Resource Management System (HRMS)",
       "Remote Monitoring & Management (RMM)",
     ],
+    href: "/live-operations",
   },
 ];
 
@@ -216,7 +221,7 @@ function ProductCard({ product }: Readonly<{ product: Product }>) {
         />
       </header>
 
-      <div className="flex flex-col px-5 pb-5 pt-[15px] lg:px-[30px] lg:pb-[29px] lg:pt-[25px]">
+      <div className="flex flex-1 flex-col px-5 pb-5 pt-[15px] lg:px-[30px] lg:pb-[29px] lg:pt-[25px]">
         <p className={`${T.pointsBold} text-[#4E6174]`}>{product.intro}</p>
 
         {!open && (
@@ -259,6 +264,19 @@ function ProductCard({ product }: Readonly<{ product: Product }>) {
               </button>
             </div>
           </div>
+        </div>
+
+        {/* Always visible (also while the mobile list is collapsed). `mt-auto`
+            pins it to the card bottom so both buttons line up on desktop. */}
+        <div className="mt-5 lg:mt-auto lg:pt-6">
+          <Link
+            href={product.href}
+            aria-label={`Learn more about ${product.name}`}
+            className={buttonClass("primary", "self-start")}
+          >
+            Learn More
+            <ArrowUpRight />
+          </Link>
         </div>
       </div>
     </article>
