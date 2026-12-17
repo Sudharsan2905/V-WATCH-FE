@@ -81,6 +81,8 @@ type FooterProps = {
   linkColumns?: LinkColumn[];
   ctaVariant?: "light" | "dark";
   isBookADemoVisible?: boolean;
+  // Where the CTA's "Book a Demo" goes. Omit to keep the default (/book-demo).
+  demoHref?: string;
   showCta?: boolean;
   showHeader?: boolean;
   // When false, the whole footer card (brand, link columns, socials, copyright)
@@ -102,6 +104,7 @@ export default function Footer({
   linkColumns = DEFAULT_COLUMNS,
   ctaVariant = "light",
   isBookADemoVisible = true,
+  demoHref,
   showHeader = true,
   showFooterCard = true,
 }: Readonly<FooterProps>) {
@@ -168,7 +171,7 @@ export default function Footer({
                 </p>
                 }
               </div>
-              {isBookADemoVisible && <BookADemo />}
+              {isBookADemoVisible && <BookADemo href={demoHref} />}
             </motion.div>
           ) : (
             // Sized to stay taller than the fine print it backs on narrow

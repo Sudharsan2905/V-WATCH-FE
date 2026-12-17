@@ -50,7 +50,9 @@ export default function PostConstructionPage() {
   return (
     <div className="relative">
       <Navbar active="Solutions" />
-      <PreConstructionHero hero={hero} />
+      {/* No "Book a Demo" in the hero; the one at the bottom (footer CTA) goes
+          to the homepage lead form. */}
+      <PreConstructionHero hero={hero} showBookADemo={false} />
       <SeoKeywords {...SEO} />
       <SinglePlatform content={unifiedPlatform} />
       <ConnectedCapabilities content={connectedCapabilities} />
@@ -67,6 +69,7 @@ export default function PostConstructionPage() {
       <Footer
         ctaTitle={footer.ctaTitle}
         ctaText={footer.ctaText}
+        demoHref="/#book-demo"
       />
     </div>
   );

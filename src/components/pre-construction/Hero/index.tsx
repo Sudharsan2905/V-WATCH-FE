@@ -45,7 +45,13 @@ type HeroContent = {
 export default function PreConstructionHero({
   hero = {},
   showCurve = true,
-}: Readonly<{ hero?: HeroContent; showCurve?: boolean }> = {}) {
+  showBookADemo = true,
+}: Readonly<{
+  hero?: HeroContent;
+  showCurve?: boolean;
+  // Set to false to drop the hero's "Book a Demo" button (Atlas / Aegis pages).
+  showBookADemo?: boolean;
+}> = {}) {
   const {
     heading = "V-Watch Atlas",
     subtitle = "The integrated intelligence platform that maps every worker, vehicle, asset, and operation across your project giving you real-time visibility, coordination, and control from day one.",
@@ -132,12 +138,14 @@ export default function PreConstructionHero({
             </p>
 
             {/* CTA button */}
-            <motion.div
-              variants={buttonReveal}
-              className="flex flex-wrap items-center gap-5 mt-[30px]"
-            >
-              <BookADemo />
-            </motion.div>
+            {showBookADemo && (
+              <motion.div
+                variants={buttonReveal}
+                className="flex flex-wrap items-center gap-5 mt-[30px]"
+              >
+                <BookADemo />
+              </motion.div>
+            )}
           </motion.div>
         </div>
       </section>
