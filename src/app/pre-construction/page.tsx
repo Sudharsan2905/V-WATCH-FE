@@ -60,7 +60,9 @@ export default function PreConstructionPage() {
   return (
     <div className="relative">
       <Navbar active="Solutions" />
-      <PreConstructionHero />
+      {/* No "Book a Demo" in the hero; the one at the bottom (footer CTA) goes
+          to the homepage lead form. */}
+      <PreConstructionHero showBookADemo={false} />
       <SeoKeywords {...SEO} />
       <SinglePlatform />
       <ConnectedCapabilities />
@@ -72,7 +74,9 @@ export default function PreConstructionPage() {
 
       <Footer
         ctaTitle="Take control of your project from day one"
-        ctaText="See how V-Watch Atlas helps you improve visibility, coordination, and performance across your construction operations."      />
+        ctaText="See how V-Watch Atlas helps you improve visibility, coordination, and performance across your construction operations."
+        demoHref="/#book-demo"
+      />
     </div>
   );
 }
