@@ -9,6 +9,14 @@ import ComplexEnvironments from "@/components/pre-construction/ComplexEnvironmen
 import PostConstructionTransition from "@/components/pre-construction/PostConstructionTransition";
 import PlatformVideo from "@/components/common/PlatformVideo";
 import SeoKeywords from "@/components/common/SeoKeywords";
+import OnPageSections, {
+  WalkthroughSection,
+} from "@/components/common/OnPageSections";
+import {
+  ATLAS_HERO,
+  ATLAS_SECTIONS,
+  ATLAS_WALKTHROUGH,
+} from "@/data/onpage-optimization";
 import { buildPageMetadata, type PageSeo } from "@/lib/seo";
 
 // SEO for the "Construction Site Management" keyword tab. Same approach as
@@ -17,9 +25,10 @@ import { buildPageMetadata, type PageSeo } from "@/lib/seo";
 const SEO: PageSeo = {
   path: "/pre-construction",
   name: "V-Watch Atlas",
-  title: "VWatch Atlas | Construction Site Management Software",
+  // Title + description from the client's on-page optimisation sheet (ATLAS).
+  title: "VWatch | Construction Operations Management Software",
   description:
-    "VWatch Atlas is construction site management software for contractors. Manage workforce, vendors, site access, safety and quality on one platform.",
+    "Explore Atlas construction operations management software for workforce records, site access, vendor coordination and construction delivery workflows.",
   heading: "V-Watch Atlas construction site management topics",
   keywords: [
     "construction site management software",
@@ -62,8 +71,9 @@ export default function PreConstructionPage() {
       <Navbar active="Solutions" />
       {/* No "Book a Demo" in the hero; the one at the bottom (footer CTA) goes
           to the homepage lead form. */}
-      <PreConstructionHero showBookADemo={false} />
+      <PreConstructionHero hero={ATLAS_HERO} showBookADemo={false} />
       <SeoKeywords {...SEO} />
+      <OnPageSections sections={ATLAS_SECTIONS} />
       <SinglePlatform />
       <ConnectedCapabilities />
       <ConnectedCapabilitiesShowcase />
@@ -71,6 +81,7 @@ export default function PreConstructionPage() {
       <PlatformOverview />
       <ComplexEnvironments />
       <PostConstructionTransition />
+      <WalkthroughSection content={ATLAS_WALKTHROUGH} />
 
       <Footer
         ctaTitle="Take control of your project from day one"

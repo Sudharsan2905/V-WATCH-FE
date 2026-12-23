@@ -8,9 +8,10 @@
 
 export const postConstructionContent = {
   hero: {
-    heading: "V-Watch Aegis",
+    // H1 + opening text from the client's on-page optimisation sheet (AEGIS).
+    heading: "Construction Site Management Software for Post-Construction Operations",
     subtitle:
-      "Operational security, monitoring, and compliance unified into one platform that protects your facility long after construction ends.",
+      "Aegis uses relevant construction project information to support Defects Liability Period (DLP) follow-up and ongoing facility operations after handover. Depending on the selected package, capabilities include asset records, maintenance, preventive maintenance and reporting.",
     // ADD → /public/post-construction/hero.webp  (full-bleed dark isometric scene)
     bgImage: "/post-construction/hero.webp",
   },
