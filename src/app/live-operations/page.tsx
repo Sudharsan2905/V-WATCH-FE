@@ -12,6 +12,10 @@ import PostConstructionTransition from "@/components/pre-construction/PostConstr
 import PlatformVideo from "@/components/common/PlatformVideo";
 import { postConstructionContent } from "@/data/post-construction";
 import SeoKeywords from "@/components/common/SeoKeywords";
+import OnPageSections, {
+  WalkthroughSection,
+} from "@/components/common/OnPageSections";
+import { AEGIS_SECTIONS, AEGIS_WALKTHROUGH } from "@/data/onpage-optimization";
 import { buildPageMetadata, type PageSeo } from "@/lib/seo";
 
 // SEO for the post-construction keywords of the "Construction Site Management"
@@ -20,9 +24,11 @@ import { buildPageMetadata, type PageSeo } from "@/lib/seo";
 const SEO: PageSeo = {
   path: "/live-operations",
   name: "V-Watch Aegis",
-  title: "VWatch Aegis | Post Construction Monitoring Platform",
+  // Title + description from the client's on-page optimisation sheet (AEGIS).
+  title:
+    "VWatch | Construction Site Management Software for Post-Construction Operations",
   description:
-    "VWatch Aegis supports post construction monitoring, defects liability period follow-up and facility operations, carrying project records into live use.",
+    "Explore Aegis construction site management software for post-construction oversight, DLP follow-up, asset records and facility maintenance.",
   heading: "V-Watch Aegis post construction topics",
   keywords: [
     "post construction monitoring",
@@ -54,6 +60,7 @@ export default function PostConstructionPage() {
           to the homepage lead form. */}
       <PreConstructionHero hero={hero} showBookADemo={false} />
       <SeoKeywords {...SEO} />
+      <OnPageSections sections={AEGIS_SECTIONS} />
       <SinglePlatform content={unifiedPlatform} />
       <ConnectedCapabilities content={connectedCapabilities} />
       <ConnectedCapabilitiesShowcase
@@ -66,6 +73,7 @@ export default function PostConstructionPage() {
       {/* Same transition section — its CTA detects this route and toggles back
           to pre-construction. */}
       <PostConstructionTransition content={continuity} />
+      <WalkthroughSection content={AEGIS_WALKTHROUGH} />
       <Footer
         ctaTitle={footer.ctaTitle}
         ctaText={footer.ctaText}

@@ -49,12 +49,18 @@ export function ArrowBadge() {
   );
 }
 
-type Props = { href?: string; className?: string; noBorder?: boolean };
+type Props = {
+  href?: string;
+  className?: string;
+  noBorder?: boolean;
+  label?: string;
+};
 
 export default function BookADemo({
   href = "/book-demo",
   className = "",
   noBorder = false,
+  label = "Book a Demo",
 }: Readonly<Props>) {
   return (
     <Link
@@ -63,7 +69,7 @@ export default function BookADemo({
       style={noBorder ? BUTTON_STYLE_NO_BORDER : BUTTON_STYLE}
     >
       <ArrowBadge />
-      Book a Demo
+      {label}
     </Link>
   );
 }
